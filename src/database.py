@@ -1,4 +1,4 @@
-"""Data Access Layer — работа с базой активов и оборудования."""
+
 
 import sqlite3
 from pathlib import Path
@@ -24,7 +24,7 @@ def init_db():
                 status TEXT DEFAULT 'в эксплуатации'
             )
         """)
-        # Демо-данные
+        
         if conn.execute("SELECT COUNT(*) FROM assets").fetchone()[0] == 0:
             conn.executemany(
                 "INSERT INTO assets (name, category, cost, status) VALUES (?, ?, ?, ?)",
