@@ -1,4 +1,4 @@
-"""Точка входа приложения (минимальный пример для ЛПЗ)."""
+
 
 from src.database import init_db, get_all_assets
 
